@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+        <title>Calculator</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+    </head>
+                <body class ="bg-emerald-200 text-slate-900 min-h-screen flex items-center justify-center p-4">
+            <main class="bg-slate-900 border border-slate-800 p-6 rounded-2xl shadow-2xl w-80">
+                <h2 class="text-xl font-bold mb-4 text-white">Tip calculator</h2>
+                <div class="mb-4">
+              <label class="block text-sm text-slate-400 mb-1 ">Bill amount</label>
+              <input type="number" id="bill" class="w-full bg-slate-950 border border-slate-800 rounded-lg p-2 text-white">
+              <label class="block text-sm text-slate-400 mb-1">Tip percent (%)</label>
+              <input type="number" id="tip" class="w-full bg-slate-950 border border-slate-800 rounded-lg p-2 text-white">
+              <p class="text-xs text-slate-400 font-sans">Tip Amount</p>
+             <span  id="tipAmountDisplay" class=" text-emerald-400 font-bold text-lg tracking-wide">0.00%</span>
+             <p class="text-xs text-slate-400 font-sans">Tottal Amount</p>
+             <span  id="tottalAmountDisplay" class="text-emerald-400 font-bold text-lg tracking-wide">0.00</span>
+             </main>
+             <script src="script.js"></script>
+</body>
+</html>
